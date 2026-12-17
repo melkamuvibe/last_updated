@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Melkamu Dejen, 3rd-year Information Systems student at Wollo University.">
+<title>Melkamu Dejen | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="#home">Melkamu Dejen</a>
+  <nav aria-label="Main navigation">
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navList" aria-label="Open menu">&#9776;</button>
+    <ul id="navList" class="nav-list">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Switch to light mode">Light</button>
+</header>
+
+<main id="main">
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p id="greeting" class="greeting">Hello,</p>
+      <h1>I'm Melkamu Dejen</h1>
+      <p class="role">3rd-Year Information Systems Student at Wollo University</p>
+      <p>I focus on web development, databases, and networking. I enjoy solving problems and building practical digital solutions.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">View projects</a>
+        <a class="btn" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <div class="photo-wrap">
+      <picture><source media="(max-width:480px)" srcset="images/profile-face.jpg"><img src="images/profile.jpg" alt="Portrait of Melkamu Dejen in a blue plaid shirt outdoors" class="photo" width="800" height="800"></picture>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About me</h2>
+    <div class="about-grid">
+      <div class="bio">
+        <p>I am Melkamu Dejen, a 3rd-year Information Systems student at Wollo University, Kombolcha Institute of Technology.</p>
+        <p>I am currently focusing on web development, databases, and networking. My goal is to become a skilled developer who builds helpful, innovative systems.</p>
+      </div>
+      <div class="focus">
+        <article><h3>Web development</h3><p>Building responsive, accessible pages with HTML, CSS, and JavaScript.</p></article>
+        <article><h3>Databases</h3><p>Designing and organizing data so systems can store and find it quickly.</p></article>
+        <article><h3>Networking</h3><p>Understanding how connected systems communicate.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <p class="note">Technical skills I use in my coursework and projects.</p>
+    <div class="skills" id="skillList">
+      <article class="skill" data-level="80"><h3>HTML</h3><div class="bar"><span></span></div></article>
+      <article class="skill" data-level="75"><h3>CSS</h3><div class="bar"><span></span></div></article>
+      <article class="skill" data-level="70"><h3>Database</h3><div class="bar"><span></span></div></article>
+      <article class="skill" data-level="60"><h3>C++</h3><div class="bar"><span></span></div></article>
+      <article class="skill" data-level="60"><h3>Java</h3><div class="bar"><span></span></div></article>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects">
+      <article class="project">
+        <h3>Library Management System</h3>
+        <p>A web-based application that automates daily library operations and replaces manual record-keeping.</p>
+        <ul class="chips"><li>Book inventory</li><li>Member registration</li><li>Borrow and return tracking</li><li>Real-time book search</li></ul>
+        <p class="tags">HTML, CSS, Database</p>
+        <button class="btn small" data-modal="lib">View details</button>
+      </article>
+      <article class="project">
+        <h3>Personal Portfolio Website</h3>
+        <p>This responsive website presenting my background, skills, projects, and contact details.</p>
+        <ul class="chips"><li>Responsive layout</li><li>Dark/light theme</li><li>Validated contact form</li></ul>
+        <p class="tags">HTML, CSS, JavaScript</p>
+        <button class="btn small" data-modal="port">View details</button>
+      </article>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <h2>Education</h2>
+    <ol class="timeline">
+      <li><h3>Previous education</h3><p><strong>Tanahaik Secondary and Preparatory School</strong><br>Secondary and preparatory education</p></li>
+      <li><h3>Wollo University</h3><p>Kombolcha Institute of Technology<br>Department of Information System &middot; 3rd Year</p></li>
+      <li><h3>In progress</h3><p>I am currently focused on building my knowledge, strengthening my technical skills, and gaining experience through academic projects. I look forward to adding future milestones here.</p></li>
+    </ol>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <div class="contact-grid">
+      <div>
+        <p>Email: <a href="mailto:melkamudejen78@gmail.com">melkamudejen78@gmail.com</a></p>
+        <p>Telegram: <a href="https://t.me/mel_ka_mu" target="_blank" rel="noopener">@mel_ka_mu</a></p>
+      </div>
+      <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required minlength="2" autocomplete="name">
+        <span class="err" id="nameErr" role="alert"></span>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+        <span class="err" id="emailErr" role="alert"></span>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required minlength="10"></textarea>
+        <span class="err" id="msgErr" role="alert"></span>
+        <button class="btn primary" type="submit">Send message</button>
+        <p id="formOk" class="ok" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer"><p>&copy; 2026 Melkamu Dejen. All rights reserved.</p></footer>
+
+<dialog id="modal" aria-labelledby="mTitle">
+  <h3 id="mTitle"></h3>
+  <p id="mBody"></p>
+  <p id="mTech" class="tags"></p>
+  <p class="note">GitHub link: add your repository URL here.</p>
+  <button class="btn small" id="mClose">Close</button>
+</dialog>
+<script src="js/script.js"></script>
+</body>
+</html>
